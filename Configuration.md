@@ -39,7 +39,9 @@ Its id will be displayed in gray under the name and have a format of `mod_id:ite
 * reverse_sneaking
 * break_in_creative
 * trees
+  * tree_breaking
   * leaves_breaking
+  * break_nether_tree_warts
 * tools
   * ignore_tools
   * preserve
