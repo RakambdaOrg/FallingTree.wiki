@@ -34,6 +34,8 @@ When an item or block is expected, you'll have to enter its id as a `string`.
 You can obtain it in-game by pressing `CTRL + H` and hover an item in your inventory.
 Its id will be displayed in gray under the name and have a format of `mod_id:item_name`.
 
+You can also reference tags with the following format: `#mod_id:tag_name`.
+
 ## FallingTree values
 ### Booleans
 * reverse_sneaking
@@ -61,8 +63,8 @@ Its id will be displayed in gray under the name and have a format of `mod_id:ite
 
 ### Array
 * tree
-  * logs_blacklisted: Array of Minecraft ids (eg: `["minecraft:cobblestone","minecraft:iron_block"]`)
-  * logs_whitelisted: Array of Minecraft ids (eg: `["minecraft:cobblestone","minecraft:iron_block"]`)
+  * logs_blacklisted: Array of Minecraft ids (eg: `["minecraft:cobblestone","minecraft:iron_block", "#minecraft:logs"]`)
+  * logs_whitelisted: Array of Minecraft ids (eg: `["minecraft:cobblestone","minecraft:iron_block", "#minecraft:logs"]`)
 * tools
-  * blacklisted: Array of Minecraft ids (eg: `["minecraft:diamond_axe","minecraft:iron_axe"]`)
-  * whitelisted: Array of Minecraft ids (eg: `["minecraft:diamond_axe","minecraft:iron_axe"]`)
+  * blacklisted: Array of Minecraft ids (eg: `["minecraft:diamond_axe","minecraft:iron_axe", "#minecraft:anvil"]`)
+  * whitelisted: Array of Minecraft ids (eg: `["minecraft:diamond_axe","minecraft:iron_axe, "#minecraft:anvil""]`)
