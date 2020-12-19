@@ -1,5 +1,7 @@
 # General
-The configuration of the mod is located under `config/falling_tree-common.toml`.
+You can modify the configuration through a GUI. It is located under `Main menu > Mods > FallingTree > Config`.
+
+Another wat is through the configuration of the mod which is located under `config/falling_tree-common.toml`.
 This file can be edited by a text editor and follow the TOML file format.
 You can look online the syntax of that kind of file.
 This is also the default format that forge uses so you should be able to find some more specific clues too.
