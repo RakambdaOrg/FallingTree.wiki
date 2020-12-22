@@ -1,3 +1,3 @@
 Welcome to the FallingTree wiki!
 
-* [Configuration](Configuration)
+* [Configuration Forge](Configuration Forge)
