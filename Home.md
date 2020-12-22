@@ -1,3 +1,3 @@
-Welcome to the EditSign wiki!
+Welcome to the FallingTree wiki!
 
 * [Configuration](Configuration)
