@@ -1,3 +1,5 @@
+* link:Home[Home]
+* link:Behavior[Behavior]
 * link:Settings[Settings]
 ** link:Settings_General[General]
 ** link:Settings_Trees[Trees]
