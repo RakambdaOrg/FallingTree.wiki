@@ -22,10 +22,10 @@ This GUI isn't activated by default and need a dependency for that.
 The dependency needed is https://www.curseforge.com/minecraft/mc-mods/cloth-config-forge[Cloth Config API (Forge)].
 When this is installed alongside FallingTree, you'll be able to go into `Main menu > Mods > FallingTree > Config`.
 
-image::https://i.imgur.com/ZNmQ7yh.png[Config button in the mod list]
+image::assets/settings/forge-config-button.png[Config button in the mod list]
 
 === Fabric
 The dependency needed is https://www.curseforge.com/minecraft/mc-mods/modmenu[Mod Menu].
 When this is installed alongside FallingTree, you'll be able to go inside `Mods > FallingTree > Config`.
 
-image::https://i.imgur.com/uXPQpsE.png[Config button in the mod list]
+image::assets/settings/fabric-config-button.png[Config button in the mod list]
