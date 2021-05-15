@@ -6,9 +6,9 @@ Here I'll try to explain in a bit more details what are the different settings y
 
 There's 3 main sections that you'll find in the configuration file or in the config GUI:
 
-* link:settings/general[General]
-* link:settings/trees[Trees]
-* link:settings/tools[Tools]
+* link:/Settings_General[General]
+* link:/Settings_Trees[Trees]
+* link:/Settings_Tools[Tools]
 
 == GUI
 
