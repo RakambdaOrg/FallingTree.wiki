@@ -1,3 +1,5 @@
+:toc: right
+
 Here I'll try to explain in a bit more details what are the different settings you'll find in FallingTree and when possible give some examples so it's clearer.
 
 There's 3 main sections that you'll find in the configuration file or in the config GUI:
