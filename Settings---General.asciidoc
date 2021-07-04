@@ -13,4 +13,10 @@
 
 - No: Breaking trees in creative won't activate the mod.
 - Yes: The mod will behave the same as in Survival mode.
+
+|Notification mode
+|How messages are sent to the player.
+
+- CHAT: Messages are sent in the chat.
+- ACTION_BAR: Messages are displayed in the player's action bar.
 |===
