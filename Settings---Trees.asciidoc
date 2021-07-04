@@ -65,8 +65,27 @@ image:assets/behavior/detection-mode-above-cut.png[]
 - Above cut: Will search in all directions but retain only logs with a `y` value greater than the cutting point.
 image:assets/behavior/detection-mode-above-y.png[]
 
-|Max size
+|Max scan size
+|The maximum number of blocks to scan when trying to detect a tree. If there's more than this value the tree won't be cut.
+
+|Max (break) size
 |The maximum size of a tree. If a tree with more elements than this value is attempted to be cut, the mod will refuse to do it.
+
+NOTE: Only applied in `Instantaneous` breaking mode.
+
+|Max size action
+|What to do when the max size of a tree is reached.
+
+- ABORT: Tree won't be cut.
+- CUT: Tree will still be cut leaving some of it untouched.
+
+|Max size order
+|In what order logs are broken.
+
+This only makes sense if `maxSize` < `maxScanSize`.
+
+- FURTHEST_FIRST: The furthest log will be broken first.
+- CLOSEST_FIRST: The closest log will be broken first.
 
 NOTE: Only applied in `Instantaneous` breaking mode.
 
@@ -113,6 +132,11 @@ NOTE: This only works in the `Instantaneous` breaking mode.
 NOTE: Durability will be used
 
 NOTE: The warts don't decay so they will be broken with a predefined radius which may leave things a bit ugly if you cut nether trees that are close to each other.
+
+|Instantly break nether tree warts
+|When set to true nether tree warts (leaves) will be broken with only one hit.
+
+NOTE: Only applied in `Shift down` breaking mode.
 
 |Search area radius
 |Defines the radius in which the tree is scanned.
