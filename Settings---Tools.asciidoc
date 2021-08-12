@@ -40,6 +40,14 @@ NOTE: The blacklist takes over the values defined in the whitelist. So if you de
 - 0.5: Will apply damage equivalent to cutting half the number of logs in the tree.
 - 0: This is a special value and will apply only 1 damage regardless of the number of logs.
 
+|Damage Rounding
+|How damage taken should be rounded if it isn't a whole number.
+
+- ROUNDING: round to the closest whole number.
+- ROUND_DOWN: round down.
+- ROUND_UP: round up.
+- PROBABILISTIC: treat decimal fraction as a probability of rounding up (ie: 9.45 will have 45% chance of being rounded up to 10 and 55% chance of being rounded down to 9).
+
 |Speed multiplicand
 |Defines how long the tool will need to hit the log in order for the tree to be cut. This value indicates a coefficient that will be applied against the number of logs present in the tree. For example:
 
