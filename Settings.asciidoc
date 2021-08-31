@@ -10,6 +10,8 @@ There's 3 main sections that you'll find in the configuration file or in the con
 * link:Settings---Trees[Trees]
 * link:Settings---Tools[Tools]
 
+Examples of full config files can be found link:Settings---Examples[here].
+
 == GUI
 
 WARNING: This method is only supported in both Fabric and Forge in 1.16.4+ releases.
