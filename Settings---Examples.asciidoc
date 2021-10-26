@@ -35,11 +35,12 @@ notification_mode = "ACTION_BAR"
 
 [tools]
 	blacklisted = ["minecraft:oak_boat", "#minecraft:flowers"]
+	preserve = false
 	ignore_tools = false
+        no_damage = false
 	speed_multiplicand = 0.0
 	whitelisted = ["minecraft:oak_boat", "#minecraft:flowers"]
 	damage_multiplicand = 1
-	preserve = false
 ----
 
 == Fabric
@@ -78,6 +79,7 @@ notification_mode = "ACTION_BAR"
 		"blacklisted": ["minecraft:oak_boat", "#minecraft:flowers"],
 		"preserve": false,
 		"ignoreTools": false,
+                "noDamage": false,
 		"damageMultiplicand": 1,
 		"speedMultiplicand": 0.0
 	}
