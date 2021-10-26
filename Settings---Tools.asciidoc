@@ -26,7 +26,7 @@ NOTE: The blacklist takes over the values defined in the whitelist. So if you de
 - No: The tool will be fully used and broken.
 - Yes: The tool won't be fully used and be left with 1 of durability.
 
-|Do not damage tools
+|No damage
 |Defines if the mod should damage the tools when a tree is cut.
 
 - Yes: The tool will be damaged. The amount of damage applied is controlled by `Damage multiplicand`.
