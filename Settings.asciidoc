@@ -14,6 +14,8 @@ Examples of full config files can be found link:Settings---Examples[here].
 
 == Server
 
+You have several options :
+
 * Edit the config file in the config directory.
 * Edit the configuration through the GUI on aclient and upload the updated configuration file to the server.
 
