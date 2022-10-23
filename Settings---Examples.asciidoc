@@ -7,6 +7,7 @@ NOTE: This is purely an example, values there won't always make sense.
 {
   "sneakMode": "IGNORE",
   "breakInCreative": true,
+  "lootInCreative": false,
   "notificationMode": "ACTION_BAR",
   "trees": {
     "whitelistedLogs": ["minecraft:anvil", "#minecraft:beds"],
@@ -27,6 +28,7 @@ NOTE: This is purely an example, values there won't always make sense.
     "allowMixedLogs": false,
     "breakNetherTreeWarts": true,
     "instantlyBreakWarts": false,
+    "breakMangroveRoots": true,
     "searchAreaRadius": -1,
     "whitelistedAdjacentBlocks": ["minecraft:anvil", "#minecraft:beds"],
     "adjacentStopMode": "STOP_ALL"
@@ -37,13 +39,15 @@ NOTE: This is purely an example, values there won't always make sense.
     "preserve": false,
     "ignoreTools": false,
     "damageMultiplicand": 1,
-    "speedMultiplicand": 0.0
+    "speedMultiplicand": 0.0,
+    "forceToolUsage": true
   },
   "player": {
     "allowedTags": ["playerTag1", "playerTag2"]
   },
   "enchantment": {
     "registerEnchant": false,
+    "registerSpecificEnchant": true,
     "hideEnchant": false
   }
 }
